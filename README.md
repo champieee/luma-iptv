@@ -24,12 +24,6 @@ Use **Explore the demo** to browse sample titles without an account. The demo is
 
 Login requests go directly from your PC to your IPTV provider. This app has no analytics or external account service. If **Remember this account** is unchecked, credentials stay in memory for the session. If checked, Windows DPAPI encrypts them for your Windows user account in `%LOCALAPPDATA%\LumaIPTV\account.dat`. Favorites use separate files in the same directory. HTTP server addresses send credentials and content over an unencrypted connection; use your provider's HTTPS address when available.
 
-## Validation and limits
-
-The release passed 22 automated API, encryption, and native playback checks, plus 11 UI navigation/layout checks. Tests cover sample provider responses, reserved characters in credentials, rejected logins, cancellation, episodes, guide text, Windows encryption, native media decoding, pause/resume/seek/stop, search, category filtering, favorites, series navigation, compact layout, and fullscreen. Login and dashboard layouts were visually inspected.
-
-Your provider account and actual IPTV streams have not been tested because credentials were not supplied. Xtream implementations vary; providers may impose connection limits, block certain clients, or expose unavailable streams. DRM playback, recording, catch-up TV, audio/subtitle track selection, and automatic updates are not implemented in this first version. The executable is not code-signed.
-
 ## Build from source
 
 Install the .NET 10 SDK for Windows, then run in this folder:
